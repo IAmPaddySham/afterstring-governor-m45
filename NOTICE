@@ -1,0 +1,13 @@
+Afterstring Module 4.5 Fail-Close Runtime Governor
+Copyright 2026 Paddy Sham
+
+Code in this repository (code/) is licensed under the Apache License,
+Version 2.0 (see LICENSE).
+Documentation, records and journals are licensed under Creative Commons
+Attribution 4.0 International (CC BY 4.0) (see LICENSE-DOCS).
+
+code/m46/ holds byte-identical copies of the frozen SB-6 = 1 Module 4.6
+flight recorder pair, also published at
+https://github.com/IAmPaddySham/afterstring-flight-recorder-m46
+The sealed held-back set and its answer key are not included.
+No model weights are included or redistributed.

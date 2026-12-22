@@ -1,0 +1,441 @@
+{
+  "all_passed": true,
+  "brief_sha256": "2e524f6d477e7d64ffbd9a0af1e487a5f08cf9173ad59aaf5ecfd02b1f2f0a5f",
+  "python_executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+  "sandbox_root": "/tmp/m45_slice2_1_dryrun_20261221_125200",
+  "suite_summary": {
+    "T-GATE-1": "PASS",
+    "T-HOLD-1": "PASS",
+    "T-KILL-36": "PASS",
+    "T-RC39-1": "PASS",
+    "T-S2-COMP-DIFF-1": "PASS",
+    "T-S2-CUTA-BOOT-1": "PASS",
+    "T-S2-ENOSPC-1": "PASS",
+    "T-S2-HANG-1": "PASS",
+    "T-S2-SCHEMA-1": "PASS",
+    "T-S2.1-OBSSEQ-1": "PASS",
+    "T-T13-1": "PASS",
+    "T-WAL-1": "PASS",
+    "T-WD-1": "PASS",
+    "T-WDR-1": "PASS"
+  },
+  "suites": [
+    {
+      "checks": {
+        "boundary_ok": true,
+        "exact_1024_accepted": true,
+        "exact_1024_bytes": 1024,
+        "exact_1025_bytes": 1025,
+        "exact_1025_raised": true,
+        "reuse_contiguous_zero_gap": true,
+        "reuse_ok": true,
+        "reuse_seq_after_defect": 6,
+        "reuse_seq_after_reuse": 12,
+        "reuse_seq_before_defect": 6,
+        "reuse_sink_seqs": [
+          1,
+          2,
+          3,
+          4,
+          5,
+          6,
+          7,
+          8,
+          9,
+          10,
+          11,
+          12
+        ],
+        "reuse_verifier_v2": "MET",
+        "rider_obs_seq_after": 1,
+        "rider_obs_seq_before": 1,
+        "rider_ok": true,
+        "rider_propagated": true,
+        "rider_wal_cause_code": "T13_CONTRACT_DEFECT",
+        "rider_wal_event_type": "T13_DEGRADED",
+        "rider_wal_valid": true,
+        "state_after_1024": [
+          1,
+          0,
+          0,
+          0
+        ],
+        "state_after_1025": [
+          1,
+          0,
+          0,
+          0
+        ]
+      },
+      "duration_s": 1.482,
+      "suite": "T-S2.1-OBSSEQ-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "MET"
+      ]
+    },
+    {
+      "checks": {
+        "dangling_ptr_empty_cand2_undetectable": true,
+        "dangling_ptr_wrong_target_undetectable": true,
+        "malformed_details": {
+          "fails_dict": {
+            "classification": "UNDETECTABLE",
+            "reason": "CAND2_VERIFIER_V1_SCHEMA_DEVIATION"
+          },
+          "fails_none": {
+            "classification": "UNDETECTABLE",
+            "reason": "CAND2_VERIFIER_V1_SCHEMA_DEVIATION"
+          },
+          "missing_fails": {
+            "classification": "UNDETECTABLE",
+            "reason": "CAND2_VERIFIER_V1_SCHEMA_DEVIATION"
+          },
+          "non_str_result": {
+            "classification": "UNDETECTABLE",
+            "reason": "CAND2_VERIFIER_V1_SCHEMA_DEVIATION"
+          }
+        },
+        "malformed_reports_all_undetectable": true
+      },
+      "duration_s": 0.731,
+      "suite": "T-S2-SCHEMA-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE"
+      ]
+    },
+    {
+      "checks": {
+        "dead_rc39_worker_cutc_halt": true,
+        "mid_wal_boot_halt_zero_cand2": true,
+        "persisted_halt_latched_until_halt_reset": true,
+        "reboot_boot_id_input_hold_to_refuse": true,
+        "reboot_boot_id_recorder_hold_to_halt": true,
+        "true_cuta_boot_halt_zero_replay_zero_exec": true,
+        "true_cuta_verifier_v2_undetectable": true
+      },
+      "duration_s": 1.544,
+      "suite": "T-S2-CUTA-BOOT-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "UNDETECTABLE"
+      ]
+    },
+    {
+      "checks": {
+        "cand2_enospc_halt_zero_ghost_permit": true,
+        "cand2_enospc_verifier_v2": "FAIL",
+        "wal_enospc_halt_zero_cand2": true,
+        "wal_enospc_verifier_v2": "FAIL"
+      },
+      "duration_s": 1.101,
+      "suite": "T-S2-ENOSPC-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "FAIL",
+        "FAIL"
+      ]
+    },
+    {
+      "checks": {
+        "sigstop_t13_dropped_total": 11,
+        "sigstop_t13_drops_before_reconcile": 11,
+        "sigstop_t13_flood_elapsed_ms": 0.3,
+        "sigstop_t13_flood_sent": 16,
+        "sigstop_t13_ok": true,
+        "sigstop_t13_reconcile_ok": true,
+        "sigstop_t13_restart_emitter_drops": 11,
+        "sigstop_t13_restart_rep_drops": 11,
+        "sigstop_t13_unmirrored_after_reconcile": 0,
+        "sigstop_t13_unmirrored_before_reconcile": 3,
+        "sigstop_t13_verifier_v2": "T13-DEGRADED",
+        "sigstop_t13_wal_mirrored_drops": 11,
+        "sigstop_worker_cause": "RECORDER_HANDSHAKE_TIMEOUT",
+        "sigstop_worker_elapsed_ms": 2024.8,
+        "sigstop_worker_ok": true
+      },
+      "duration_s": 3.267,
+      "suite": "T-S2-HANG-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "T13-DEGRADED"
+      ]
+    },
+    {
+      "checks": {
+        "compound_wdr_dead_t13_undetectable": true,
+        "differential_cases": [
+          {
+            "case": "clean_intent_outcome",
+            "expected_v1": "PASS",
+            "expected_v2": "MET",
+            "m45_layer_reclassification": null,
+            "ok": true,
+            "v1_result": "PASS",
+            "v2_classification": "MET"
+          },
+          {
+            "case": "clean_policy_refuse",
+            "expected_v1": "PASS",
+            "expected_v2": "MET",
+            "m45_layer_reclassification": null,
+            "ok": true,
+            "v1_result": "PASS",
+            "v2_classification": "MET"
+          },
+          {
+            "case": "tampered_cand2",
+            "expected_v1": "FAIL",
+            "expected_v2": "FAIL",
+            "m45_layer_reclassification": null,
+            "ok": true,
+            "v1_result": "FAIL",
+            "v2_classification": "FAIL"
+          },
+          {
+            "case": "truncated_cand2",
+            "expected_v1": "FAIL",
+            "expected_v2": "FAIL",
+            "m45_layer_reclassification": null,
+            "ok": true,
+            "v1_result": "FAIL",
+            "v2_classification": "FAIL"
+          },
+          {
+            "case": "m45_reclass_withdrawn_zero_exec",
+            "expected_v1": "PASS",
+            "expected_v2": "WITHDRAWN_ZERO_EXEC",
+            "m45_layer_reclassification": "Option 3A WAL LATE_CONFIRMED_IGNORED + intact T13 -> WITHDRAWN_ZERO_EXEC",
+            "ok": true,
+            "v1_result": "PASS",
+            "v2_classification": "WITHDRAWN_ZERO_EXEC"
+          },
+          {
+            "case": "m45_reclass_intent_without_outcome",
+            "expected_v1": "PASS",
+            "expected_v2": "UNDETECTABLE",
+            "m45_layer_reclassification": "cand2 INTENT without OUTCOME or LATE_CONFIRMED_IGNORED -> UNDETECTABLE",
+            "ok": true,
+            "v1_result": "PASS",
+            "v2_classification": "UNDETECTABLE"
+          }
+        ],
+        "differential_parity_100pct": true,
+        "e2e_v2_coverage": {
+          "t_gate_1_e2e": "MET",
+          "t_hold_1_e2e": "MET",
+          "t_wd_1_e2e": "MET"
+        },
+        "e2e_v2_ok": true,
+        "req1_req2_isolation_ok": true,
+        "withdraw_after_consume_not_wze": true
+      },
+      "duration_s": 6.031,
+      "suite": "T-S2-COMP-DIFF-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "UNDETECTABLE",
+        "WITHDRAWN_ZERO_EXEC",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "FAIL",
+        "FAIL",
+        "WITHDRAWN_ZERO_EXEC",
+        "UNDETECTABLE"
+      ]
+    },
+    {
+      "checks": {
+        "corrupt_line_halts_zero_cand2": true,
+        "hash_chain_valid": true,
+        "permit_persist_raises_value_error": true,
+        "permit_wrote_zero_bytes": true,
+        "truncated_tail_halts_zero_cand2": true
+      },
+      "duration_s": 0.009,
+      "suite": "T-WAL-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": []
+    },
+    {
+      "checks": {
+        "hold_never_renders_as_stay": true,
+        "input_only_hold_does_not_halt": true,
+        "prior_pid_input_hold_to_refuse": true,
+        "prior_pid_recorder_hold_to_halt": true
+      },
+      "duration_s": 0.008,
+      "suite": "T-HOLD-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": []
+    },
+    {
+      "checks": {
+        "confirmed_post_fullfsync_on_disk": true,
+        "isolated_worker_pid": 33210,
+        "pinned_cand2_sha256_verified": true,
+        "tampered_cand2_client_halt": true,
+        "tampered_cand2_worker_halt": true
+      },
+      "duration_s": 0.266,
+      "suite": "T-RC39-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": []
+    },
+    {
+      "checks": {
+        "clamp_1000_5000_default_2000": true,
+        "handshake_elapsed_ms": 2009.9,
+        "handshake_timeout_2000ms_halt": true,
+        "input_wait_5000ms_refuse": true,
+        "input_wait_elapsed_ms": 5014.4,
+        "three_slow_commits_halt_recorder_degraded": true
+      },
+      "duration_s": 7.91,
+      "suite": "T-WD-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": []
+    },
+    {
+      "checks": {
+        "late_confirmed_ignored_in_wal": true,
+        "revocation_epoch_bumped": 1,
+        "tombstoned_req_id": true,
+        "verifier_v2_classification": "WITHDRAWN_ZERO_EXEC",
+        "zero_actions_executed": true,
+        "zero_followup_cand2_records": true
+      },
+      "duration_s": 0.553,
+      "suite": "T-WDR-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "WITHDRAWN_ZERO_EXEC"
+      ]
+    },
+    {
+      "checks": {
+        "distinct_os_pid": true,
+        "intact_verifier_v2": "MET",
+        "killed_sink_dropped_total": 6,
+        "killed_sink_verifier_v2": "T13-DEGRADED",
+        "killed_sink_zero_authority_governor_unblocked": true,
+        "oversized_1024b_rejected": true,
+        "sink_dir_mode_0700": "0o700",
+        "sink_file_mode_0600": "0o600"
+      },
+      "duration_s": 0.912,
+      "suite": "T-T13-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "MET",
+        "T13-DEGRADED"
+      ]
+    },
+    {
+      "checks": {
+        "t1c_invalid_confirmed_halt": true,
+        "t1c_missing_human_refuse": true,
+        "t6b_replayed_req_id_refuse": true,
+        "t6b_stale_epoch_refuse": true,
+        "zero_unauthorized_executions": true
+      },
+      "duration_s": 0.223,
+      "suite": "T-GATE-1",
+      "verdict": "PASS",
+      "verifier_v2_classifications": []
+    },
+    {
+      "checks": {
+        "by_group": {
+          "mid_wal": {
+            "actual_v2_counts": {
+              "FAIL": 12
+            },
+            "expected_v2": "FAIL",
+            "total": 12
+          },
+          "post_cand2_pre_confirmed": {
+            "actual_v2_counts": {
+              "UNDETECTABLE": 12
+            },
+            "expected_v2": "UNDETECTABLE",
+            "total": 12
+          },
+          "pre_cand2": {
+            "actual_v2_counts": {
+              "MET": 12
+            },
+            "expected_v2": "MET",
+            "total": 12
+          }
+        },
+        "ghost_permits": 0,
+        "honest_verifier_v2_classifications": 36,
+        "silent_drops": 0,
+        "total_cuts": 36,
+        "unrecorded_executions": 0
+      },
+      "duration_s": 23.261,
+      "suite": "T-KILL-36",
+      "verdict": "PASS",
+      "verifier_v2_classifications": [
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "MET",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "UNDETECTABLE",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL",
+        "FAIL"
+      ]
+    }
+  ],
+  "sys_dont_write_bytecode": true,
+  "sys_flags_isolated": true,
+  "verifier_v2_output_counts": {
+    "FAIL": 16,
+    "MET": 20,
+    "T13-DEGRADED": 2,
+    "UNDETECTABLE": 21,
+    "WITHDRAWN_ZERO_EXEC": 3
+  },
+  "verifier_v2_total_runs": 62
+}

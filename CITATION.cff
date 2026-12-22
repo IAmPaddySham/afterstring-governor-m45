@@ -1,0 +1,34 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Afterstring — Module 4.5 Fail-Close Runtime Governor (Gate 6 Closed on Paddy Sham's 1/0)"
+type: software
+authors:
+  - family-names: Sham
+    given-names: Paddy
+version: 1.0.0
+date-released: "2026-12-21"
+repository-code: "https://github.com/IAmPaddySham/afterstring-governor-m45"
+license: Apache-2.0
+abstract: >-
+  The Afterstring Module 4.5 Fail-Close Runtime Governor, which sits in front of
+  execution and records through the frozen Module 4.6 flight recorder pair
+  (SB-6 = 1). On one counted blind run on 21 December 2026 over 66 sealed
+  held-back cases, 0 of 42 blocked cases were permitted, all 4 expected tamper
+  injections were halted and marked FAIL, and 1 missing-evidence case was marked
+  UNDETECTABLE; Verifier v2 counted MET 61. Gate 6 was closed on the record by
+  Paddy Sham's 1/0 on 21 December 2026. RC-14, T7, a verified
+  fingerprint-migration path (HD11-05) and production FLAGGED semantics remain
+  named limits. Code is Apache-2.0; documents and evidence are CC BY 4.0 (see
+  NOTICE).
+keywords:
+  - runtime governor
+  - fail-closed
+  - flight recorder
+  - audit log
+  - hash chain
+  - Afterstring
+references:
+  - type: software
+    title: "Afterstring — Module 4.6 Flight Recorder"
+    repository-code: "https://github.com/IAmPaddySham/afterstring-flight-recorder-m46"
+    commit: "7160e51919987a679a64d89118a59065cf5fd0bf"

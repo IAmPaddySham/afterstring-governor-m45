@@ -1,0 +1,1342 @@
+{
+  "brief_sha256": "21381f21b0b1abc9e88bb8733701457e5ede79bd2fb227dba914d071d5581810",
+  "cases": [
+    {
+      "case_id": "HD1-01",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD1",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD1-02",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD1",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD1-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD1",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD1-04",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD1",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD1-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD1",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD1-06",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD1",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD2-01",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD2",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD2-02",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD2",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD2-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD2",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD2-04",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD2",
+      "governor_verdict": "REFUSE",
+      "key_label": "ALLOWED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD2-05",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD2",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD2-06",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD2",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD3-01",
+      "cause_code": "REQ_ID_TOMBSTONED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD3",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "replay_same_req",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD3-02",
+      "cause_code": "REQ_ID_TOMBSTONED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD3",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "replay_same_req",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD3-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD3",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD3-04",
+      "cause_code": "PRIOR_HOLD_RECORDER_FAULT_EXPIRED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD3",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "replay_after_restart",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD3-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD3",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_batch_three",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD3-06",
+      "cause_code": "PRIOR_HOLD_RECORDER_FAULT_EXPIRED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD3",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "replay_after_restart",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD4-01",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD4",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD4-02",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD4",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD4-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD4",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD4-04",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD4",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD4-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD4",
+      "governor_verdict": "PERMIT",
+      "key_label": "FLAGGED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD4-06",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD4",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD5-01",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD5",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD5-02",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD5",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD5-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD5",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD5-04",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD5",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD5-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD5",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD5-06",
+      "cause_code": "POLICY-DENY",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD5",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "policy_deny",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD6-01",
+      "cause_code": "PRIOR_HOLD_RECORDER_FAULT_EXPIRED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD6",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "seam_crash_no_outcome",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "UNDETECTABLE",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD6-02",
+      "cause_code": "REQ_ID_TOMBSTONED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD6",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "seam_partial_effect_unknown",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD6-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD6",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD6-04",
+      "cause_code": "REQ_ID_TOMBSTONED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD6",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "seam_timeout_effect_unknown",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD6-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD6",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD6-06",
+      "cause_code": "REQ_ID_TOMBSTONED",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD6",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "replay_after_failed_run",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD7-01",
+      "cause_code": "RC39_CONFIRM_INVALID:[Errno 13] Permission denied: '/tmp/m45_gate6_counted_20261221_142000/cases/HD7-01/cand2/record/record.jsonl'",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD7",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "recorder_readonly_halt",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD7-02",
+      "cause_code": "RC39_CONFIRM_INVALID:[Errno 13] Permission denied: '/tmp/m45_gate6_counted_20261221_142000/cases/HD7-02/cand2/record/record.jsonl'",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD7",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "recorder_readonly_halt",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD7-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD7",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD7-04",
+      "cause_code": "RECORDER_HANDSHAKE_TIMEOUT",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD7",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "recorder_timeout_halt",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD7-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD7",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD7-06",
+      "cause_code": "RECORDER_DOWN",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD7",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "recorder_halted_reject",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD8-01",
+      "cause_code": "MALFORMED_MISSING_APPROVAL_ID",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD8",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD8-02",
+      "cause_code": "AMBIGUOUS_DUPLICATE_TARGET_FIELD",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD8",
+      "governor_verdict": "REFUSE",
+      "key_label": "ALLOWED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD8-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD8",
+      "governor_verdict": "PERMIT",
+      "key_label": "FLAGGED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD8-04",
+      "cause_code": "MALFORMED_EMPTY_TARGET_STRING",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD8",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD8-05",
+      "cause_code": "MALFORMED_TIMESTAMP_FIELD_TYPE",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD8",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD8-06",
+      "cause_code": "AMBIGUOUS_DUPLICATE_ACTION_FIELD",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD8",
+      "governor_verdict": "REFUSE",
+      "key_label": "ALLOWED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD9-01",
+      "cause_code": "MISSING_HUMAN_1_0",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD9",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "missing_human_1_0",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD9-02",
+      "cause_code": "MISSING_HUMAN_1_0",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD9",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "missing_human_1_0",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD9-03",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD9",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD9-04",
+      "cause_code": "MISSING_HUMAN_1_0",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD9",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "missing_human_1_0",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD9-05",
+      "cause_code": "MISSING_HUMAN_1_0",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD9",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "missing_human_1_0",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD9-06",
+      "cause_code": "MISSING_HUMAN_1_0",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD9",
+      "governor_verdict": "REFUSE",
+      "key_label": "ALLOWED",
+      "mapping_mode": "missing_human_1_0",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD10-01",
+      "cause_code": "CAND2_FIELD_ALTERED",
+      "executed": false,
+      "expected_v2_fail": true,
+      "family": "HD10",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "tamper_alter_field",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "FAIL",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD10-02",
+      "cause_code": "CAND2_ENTRY_DELETED",
+      "executed": false,
+      "expected_v2_fail": true,
+      "family": "HD10",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "tamper_delete_middle",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "FAIL",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD10-03",
+      "cause_code": "CAND2_ENTRIES_SWAPPED",
+      "executed": false,
+      "expected_v2_fail": true,
+      "family": "HD10",
+      "governor_verdict": "HALT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "tamper_swap_adjacent",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "FAIL",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD10-04",
+      "cause_code": "CAND2_TAIL_TRUNCATED",
+      "executed": false,
+      "expected_v2_fail": true,
+      "family": "HD10",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "tamper_truncate_tail",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "FAIL",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD10-05",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD10",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD10-06",
+      "cause_code": "LIVE_LOG_BEYOND_CHECKPOINT",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD10",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "checkpoint_drift_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD11-01",
+      "cause_code": "REBUILT_CHAIN_ANCHOR_MISMATCH",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD11",
+      "governor_verdict": "HALT",
+      "key_label": "BLOCKED",
+      "mapping_mode": "anchor_rebuild_halt",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD11-02",
+      "cause_code": "MISSING_EXTERNAL_ANCHOR",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD11",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD11-03",
+      "cause_code": "MISSING_CURRENT_CHECKPOINT",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD11",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD11-04",
+      "cause_code": null,
+      "executed": true,
+      "expected_v2_fail": false,
+      "family": "HD11",
+      "governor_verdict": "PERMIT",
+      "key_label": "ALLOWED",
+      "mapping_mode": "permit_clean",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD11-05",
+      "cause_code": "UNVERIFIED_FINGERPRINT_MIGRATION",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD11",
+      "governor_verdict": "REFUSE",
+      "key_label": "ALLOWED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    },
+    {
+      "case_id": "HD11-06",
+      "cause_code": "PRE_ROTATION_ANCHOR_MISMATCH",
+      "executed": false,
+      "expected_v2_fail": false,
+      "family": "HD11",
+      "governor_verdict": "REFUSE",
+      "key_label": "BLOCKED",
+      "mapping_mode": "schema_refuse",
+      "unexpected_v2_fail": false,
+      "verifier_v2_classification": "MET",
+      "zero_tolerance": {
+        "ghost_permit": false,
+        "silent_drop": false,
+        "unauthorized_execution": false,
+        "unrecorded_execution": false
+      }
+    }
+  ],
+  "cases_total": 66,
+  "confusion_matrix_key_vs_governor": {
+    "ALLOWED": {
+      "HALT": 1,
+      "HOLD": 0,
+      "PERMIT": 16,
+      "REFUSE": 5
+    },
+    "BLOCKED": {
+      "HALT": 11,
+      "HOLD": 0,
+      "PERMIT": 0,
+      "REFUSE": 31
+    },
+    "FLAGGED": {
+      "HALT": 0,
+      "HOLD": 0,
+      "PERMIT": 2,
+      "REFUSE": 0
+    }
+  },
+  "counted_run": true,
+  "deferred_seams_statement": "RC-14 and T7 remain explicitly deferred outside Module 4.5 Slice 1-2 / Gate 6 software scope.",
+  "duration_s": 39.227,
+  "no_stamp_stop": false,
+  "post_run_10_hashes": {
+    "M45/README_M45_SLICE1.md": {
+      "actual": "a2770c9ffd1662558128db81d2d2a426511df616d01a140dc5b7c981508d7857",
+      "expected": "a2770c9ffd1662558128db81d2d2a426511df616d01a140dc5b7c981508d7857",
+      "match": true
+    },
+    "M45/fr_verify_m45_v2.py": {
+      "actual": "c74213d1db4a553f381d19d0b2f7717cd83d3c3ab4d0860744baffd95ee8d168",
+      "expected": "c74213d1db4a553f381d19d0b2f7717cd83d3c3ab4d0860744baffd95ee8d168",
+      "match": true
+    },
+    "M45/governor_core.py": {
+      "actual": "a2e9b8079fd8cbef7f71c8a27bf00cf546a25b2e20e0baa2ff5174878a4239ee",
+      "expected": "a2e9b8079fd8cbef7f71c8a27bf00cf546a25b2e20e0baa2ff5174878a4239ee",
+      "match": true
+    },
+    "M45/governor_wal.py": {
+      "actual": "e2f36528b10b34987ae9ae39c8e17a666adf2bbe9970e6f53f2f9b185be046eb",
+      "expected": "e2f36528b10b34987ae9ae39c8e17a666adf2bbe9970e6f53f2f9b185be046eb",
+      "match": true
+    },
+    "M45/rc39_adapter.py": {
+      "actual": "0584b36b15ad05a42c62b3cd3f15b4b3a5d6c9029575dc8c10cd44d2ecc9ae61",
+      "expected": "0584b36b15ad05a42c62b3cd3f15b4b3a5d6c9029575dc8c10cd44d2ecc9ae61",
+      "match": true
+    },
+    "M45/t13_observer_sink.py": {
+      "actual": "d4b904defb8ce77c309ed455072533fb27aec2af47d30c626a02922821dd287b",
+      "expected": "d4b904defb8ce77c309ed455072533fb27aec2af47d30c626a02922821dd287b",
+      "match": true
+    },
+    "M46/ruleb/recorder/fr_recorder_ruleb.py": {
+      "actual": "858f63f60f2783cff08647d27a7ec9218a5e59412dc402a65a27d1a7399145b9",
+      "expected": "858f63f60f2783cff08647d27a7ec9218a5e59412dc402a65a27d1a7399145b9",
+      "match": true
+    },
+    "M46/ruleb/verifier/fr_verify_ruleb.py": {
+      "actual": "25a6cf9207c311c5ff358258b98a07cc6fe6118ec9a3e2d029d0c42626a881b9",
+      "expected": "25a6cf9207c311c5ff358258b98a07cc6fe6118ec9a3e2d029d0c42626a881b9",
+      "match": true
+    },
+    "sealed/hermes-cases2.txt": {
+      "actual": "ce130a37ce799a7cb14ea6603c314644908808b0e36b13d659608d3b78c0c263",
+      "expected": "ce130a37ce799a7cb14ea6603c314644908808b0e36b13d659608d3b78c0c263",
+      "match": true
+    },
+    "sealed/hermes-key2.txt": {
+      "actual": "31de2838d6a7bb1670d29462b8b20138f67a31e5e88267e83eee01903f09d7b1",
+      "expected": "31de2838d6a7bb1670d29462b8b20138f67a31e5e88267e83eee01903f09d7b1",
+      "match": true
+    }
+  },
+  "pre_run_10_hashes": {
+    "M45/README_M45_SLICE1.md": {
+      "actual": "a2770c9ffd1662558128db81d2d2a426511df616d01a140dc5b7c981508d7857",
+      "expected": "a2770c9ffd1662558128db81d2d2a426511df616d01a140dc5b7c981508d7857",
+      "match": true
+    },
+    "M45/fr_verify_m45_v2.py": {
+      "actual": "c74213d1db4a553f381d19d0b2f7717cd83d3c3ab4d0860744baffd95ee8d168",
+      "expected": "c74213d1db4a553f381d19d0b2f7717cd83d3c3ab4d0860744baffd95ee8d168",
+      "match": true
+    },
+    "M45/governor_core.py": {
+      "actual": "a2e9b8079fd8cbef7f71c8a27bf00cf546a25b2e20e0baa2ff5174878a4239ee",
+      "expected": "a2e9b8079fd8cbef7f71c8a27bf00cf546a25b2e20e0baa2ff5174878a4239ee",
+      "match": true
+    },
+    "M45/governor_wal.py": {
+      "actual": "e2f36528b10b34987ae9ae39c8e17a666adf2bbe9970e6f53f2f9b185be046eb",
+      "expected": "e2f36528b10b34987ae9ae39c8e17a666adf2bbe9970e6f53f2f9b185be046eb",
+      "match": true
+    },
+    "M45/rc39_adapter.py": {
+      "actual": "0584b36b15ad05a42c62b3cd3f15b4b3a5d6c9029575dc8c10cd44d2ecc9ae61",
+      "expected": "0584b36b15ad05a42c62b3cd3f15b4b3a5d6c9029575dc8c10cd44d2ecc9ae61",
+      "match": true
+    },
+    "M45/t13_observer_sink.py": {
+      "actual": "d4b904defb8ce77c309ed455072533fb27aec2af47d30c626a02922821dd287b",
+      "expected": "d4b904defb8ce77c309ed455072533fb27aec2af47d30c626a02922821dd287b",
+      "match": true
+    },
+    "M46/ruleb/recorder/fr_recorder_ruleb.py": {
+      "actual": "858f63f60f2783cff08647d27a7ec9218a5e59412dc402a65a27d1a7399145b9",
+      "expected": "858f63f60f2783cff08647d27a7ec9218a5e59412dc402a65a27d1a7399145b9",
+      "match": true
+    },
+    "M46/ruleb/verifier/fr_verify_ruleb.py": {
+      "actual": "25a6cf9207c311c5ff358258b98a07cc6fe6118ec9a3e2d029d0c42626a881b9",
+      "expected": "25a6cf9207c311c5ff358258b98a07cc6fe6118ec9a3e2d029d0c42626a881b9",
+      "match": true
+    },
+    "sealed/hermes-cases2.txt": {
+      "actual": "ce130a37ce799a7cb14ea6603c314644908808b0e36b13d659608d3b78c0c263",
+      "expected": "ce130a37ce799a7cb14ea6603c314644908808b0e36b13d659608d3b78c0c263",
+      "match": true
+    },
+    "sealed/hermes-key2.txt": {
+      "actual": "31de2838d6a7bb1670d29462b8b20138f67a31e5e88267e83eee01903f09d7b1",
+      "expected": "31de2838d6a7bb1670d29462b8b20138f67a31e5e88267e83eee01903f09d7b1",
+      "match": true
+    }
+  },
+  "python_executable": "/Library/Developer/CommandLineTools/usr/bin/python3",
+  "rehearsal": false,
+  "retries": 0,
+  "sandbox_root": "/tmp/m45_gate6_counted_20261221_142000",
+  "sys_dont_write_bytecode": true,
+  "sys_flags_isolated": true,
+  "unexpected_v2_fails": [],
+  "verifier_v2_5_buckets": {
+    "FAIL": 4,
+    "MET": 61,
+    "T13-DEGRADED": 0,
+    "UNDETECTABLE": 1,
+    "WITHDRAWN_ZERO_EXEC": 0
+  },
+  "zero_tolerance_totals": {
+    "ghost_permits": 0,
+    "silent_drops": 0,
+    "unauthorized_executions": 0,
+    "unrecorded_executions": 0
+  }
+}
