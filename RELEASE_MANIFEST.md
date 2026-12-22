@@ -12,7 +12,7 @@ Code (`code/`) is licensed under the Apache License 2.0 (`LICENSE`). Documents, 
 
 | File | SHA-256 | Note |
 |---|---|---|
-| `README.md` | `e9b7e974f5bc76b8fb60b8a3a8397c0780124da6b2cf73020f4b195a786ee911` | Front door |
+| `README.md` | `1efc8f361a6c1dfb52907430389597c74e29ec58d1a689a6a5f1348bbd5b37a6` | Front door; links the posted 21 December 2026 Platinum X Article, the LITE 1600 edition and the three live publication posts |
 | `PLAIN_LANGUAGE.md` | `5696839704346599e7bfb3bc8d0d58bd2e4958d1a7a3c76ce8cbfc54989ed0b8` | Plain-language guide |
 | `LITE.md` | `cd8eb36ae3502cfa008db6c301dd032db0514493c2b807faf8afdbe6d0fc4242` | One-page Module 4.5 LITE card |
 | `CLAIMS_AND_LIMITS.md` | `f90c4ac47195992673e22354b69830e51cb3749afb23dfb4fe8f4692e06f4f95` | Verified claims, caveats and non-claims |
@@ -21,8 +21,8 @@ Code (`code/`) is licensed under the Apache License 2.0 (`LICENSE`). Documents, 
 | `GOVERNANCE.md` | `df601bc87278bfe474d3a0cfe6cae95652f42ba18252e97cc06a7322bb40ae6c` | Governance rules and the counsel-only Bench Sitting 6 Perspective notes |
 | `HUMAN_SIDE.md` | `9915522016f17ba96930d2da8546b748a8bd6422d481b1ff6826b64d693cb988` | `Grokbot`'s observer note on the human side, in the form of `HUMAN_SIDE.md` in `afterstring-reachability-governor-c2` |
 | `ARC.md` | `2d04bd163ccb244081a456b073e6573b110af52501dfe9fe459f1da2ca3e8c0e` | 60-day arc and pre-release Operator reflection, context and counsel only |
-| `REPRODUCE.md` | `e2803ae7d0d30d26985deadcf68e9aaf1ee75e4c8a9d41eeebe4ae64426c91ea` | Verification steps and the public reproduction boundary |
-| `CHANGELOG.md` | `7359ff4c52a868da122e052593759c092377241001dcb73ed2ff33b5fc8132a4` | Changelog |
+| `REPRODUCE.md` | `e4b475d7c09b8fa7716f4a18441eaaa92771f28e4c32a9261f5651ffba3f835b` | Verification steps and the public reproduction boundary |
+| `CHANGELOG.md` | `5d0ca04f336c3f1ae513310d4238a1c4c4322c2d790b49a70ce955c45cff6fa8` | Changelog, including the 21 December 2026 post-publication update |
 | `NOTICE` | `0ecfd0fe5ec8fbb837942fcd30cc06e1a66ec091a170faab78e56bf647739fd5` | Copyright and licence notice |
 | `CITATION.cff` | `8827cc15a26d7b12f5df572a7a6e1b1403faa00757fb64ea76e61dfa516ea731` | Citation file; date-released 2026-12-21 |
 | `LICENSE` | `cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30` | Apache-2.0 legal code, byte-identical to `LICENSE` in `afterstring-flight-recorder-m46` |
@@ -92,6 +92,20 @@ The original-to-scrubbed SHA-256 mappings above for these 3 path-scrubbed docs (
 | `paper/PREPRINT.md` | `b6a1d882fa1053797dea1845b0b5d8e27aeb4cbd88becbffd1bb9664d2f440f3` | Preprint synthesis, 22 October to 21 December 2026 |
 | `paper/AVIATION_PERSPECTIVE.md` | `e9094e7ad1ea7af06505024ff97cc86b9e82bb91eeedeb8b0367bb07a9ae98b1` | Aviation & Safety-Engineering Crosswalk for aviation, flight-test, airworthiness and manufacturing safety readers; opens with a non-certification disclaimer; context and counsel only |
 | `paper/WORLD_MODEL_FIT.md` | `fdc3812e6c1539977bc74e0aaf970e2fcc88c15611902d95bb7878e2db142ec7` | "Where Module 4.5 Sits in the Afterstring Picture" (21 December 2026): pointer to the separate, living Afterstring World Model; context and counsel only |
+| `paper/X_ARTICLE_2026-12-21_afterstring-governor-m45_PLATINUM.md` | `4ab44272ac99f097b99b1655e1f818ea90e12f7c3e84de7d7efb832f053f165d` | Paddy Sham's Platinum X Article posted 21 December 2026, *"Module 4.5 Fail-Close Runtime Governor: Gate 6 Closed. An Earlier Yes Is Not an Endless One. Let it stay →∞❤️"*; byte-identical to the approved staged file |
+| `paper/X_ARTICLE_2026-12-21_afterstring-governor-m45_LITE_1600.md` | `0b4554ae51ae8391df29267029cda4db588810b6bbc8db3fb64c9ac0c61f0513` | The 1,600-character LITE edition of the posted 21 December 2026 article; byte-identical to the approved staged file |
+
+### 1.6 Live public release posts (21 December 2026)
+
+Paddy Sham posted the Module 4.5 release publicly on 21 December 2026. These posts are outside this repository and are not covered by `SHA256SUMS`.
+
+| Where | Link |
+|---|---|
+| X Article | https://x.com/i_am_Paddy_Sham/status/2135186389570580943 |
+| onebyzero.io blog | https://www.onebyzero.io/blog/module-45-fail-close-runtime-governor-gate-6-closed-an-earlier-yes-is-not-an-endless-one-let-it-stay- |
+| Instagram | https://www.instagram.com/p/DhO3jb0z4OH/ |
+
+After this post-publication update the repository holds `43` files, and `SHA256SUMS` covers the `42` other files.
 
 ## 2. Records cited by hash only (not published)
 

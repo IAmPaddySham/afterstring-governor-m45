@@ -65,6 +65,8 @@ All code uses the Python standard library only. The durable-write path uses macO
 - **Arc, human side and governance:** [`ARC.md`](ARC.md), the 60-day timeline of Module 4.5 from the 22 October 2026 X article to the 21 December 2026 release, with `Grokbot`'s pre-release reflection (context and counsel only); [`HUMAN_SIDE.md`](HUMAN_SIDE.md), `Grokbot`'s observer note on how Paddy Sham held Module 4.5; `GOVERNANCE.md`; `REPRODUCE.md`; `CHANGELOG.md`.
 - **Paper:** `paper/DESIGN_GOAL.md`, `paper/M45_FINDINGS.md`, `paper/ANALYSIS.md`, `paper/PREPRINT.md`, and [`paper/AVIATION_PERSPECTIVE.md`](paper/AVIATION_PERSPECTIVE.md), an Aviation & Safety-Engineering Crosswalk that opens with a non-certification disclaimer and ends with "Where the Analogy Stops" (context and counsel only).
 - **Where this module sits:** [`paper/WORLD_MODEL_FIT.md`](paper/WORLD_MODEL_FIT.md), a 1-page dated pointer (21 December 2026) to the separate, living Afterstring World Model (context and counsel only).
+- **Posted 21 December 2026 release article:** [`paper/X_ARTICLE_2026-12-21_afterstring-governor-m45_PLATINUM.md`](paper/X_ARTICLE_2026-12-21_afterstring-governor-m45_PLATINUM.md), Paddy Sham's Platinum X Article *"Module 4.5 Fail-Close Runtime Governor: Gate 6 Closed. An Earlier Yes Is Not an Endless One. Let it stay →∞❤️"*, and [`paper/X_ARTICLE_2026-12-21_afterstring-governor-m45_LITE_1600.md`](paper/X_ARTICLE_2026-12-21_afterstring-governor-m45_LITE_1600.md), its 1,600-character LITE edition; both byte-identical to the files Paddy Sham approved for posting. [`ARTICLE.md`](ARTICLE.md), the 22 October 2026 founding article, is unchanged.
+- **Live public release posts (21 December 2026):** [X Article](https://x.com/i_am_Paddy_Sham/status/2135186389570580943), [onebyzero.io blog](https://www.onebyzero.io/blog/module-45-fail-close-runtime-governor-gate-6-closed-an-earlier-yes-is-not-an-endless-one-let-it-stay-), and [Instagram](https://www.instagram.com/p/DhO3jb0z4OH/).
 - **Code:** `code/`, as listed above.
 - **Records:** `records/`, the Gate 6 chain Rows 345, 364, 365, 366, 368, 369, 370 and 371. Two of these are path-scrubbed public copies (Row 345, Row 364); the rest are byte-exact copies of the filed archive.
 - **Journals:** `journals/`, the 21 December 2026 opening public journal (8:25 AM PST) and the Gate 6 closure public journal (Row 372).
@@ -84,7 +86,7 @@ sha256sum -c SHA256SUMS
 
 or, on macOS, `shasum -a 256 -c SHA256SUMS`.
 
-`40/40 OK` covers every tracked file except `SHA256SUMS` itself (`SHA256SUMS` does not hash itself). Three documents are path-scrubbed public copies, so hashes quoted in byte-exact evidence for their filed originals differ from the shipped files on purpose; see [`RELEASE_MANIFEST.md`](RELEASE_MANIFEST.md) for the original-to-shipped map.
+`42/42 OK` covers every tracked file except `SHA256SUMS` itself (`SHA256SUMS` does not hash itself). Three documents are path-scrubbed public copies, so hashes quoted in byte-exact evidence for their filed originals differ from the shipped files on purpose; see [`RELEASE_MANIFEST.md`](RELEASE_MANIFEST.md) for the original-to-shipped map.
 
 ## Licence
 

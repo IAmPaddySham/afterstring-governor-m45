@@ -24,7 +24,7 @@ On macOS:
 shasum -a 256 -c SHA256SUMS
 ```
 
-Expected: 40 lines, each ending in `: OK`, and no `FAILED` line. `40/40 OK` covers all 40 other tracked files; `SHA256SUMS` does not hash itself. To check `SHA256SUMS` itself, compare its own digest (`sha256sum SHA256SUMS` on Linux, `shasum -a 256 SHA256SUMS` on macOS) against the digest published in the GitHub Release note.
+Expected: 42 lines, each ending in `: OK`, and no `FAILED` line. `42/42 OK` covers all 42 other tracked files; `SHA256SUMS` does not hash itself. To check `SHA256SUMS` itself, compare its own digest (`sha256sum SHA256SUMS` on Linux, `shasum -a 256 SHA256SUMS` on macOS) against the digest published in the GitHub Release note.
 
 Three documents (`code/README_M45_SLICE1.md`, Row 345, Row 364) are path-scrubbed public copies, so hashes quoted inside byte-exact evidence for their filed originals differ from the shipped files on purpose. See [`RELEASE_MANIFEST.md`](RELEASE_MANIFEST.md) for the original-to-shipped map.
 
@@ -104,7 +104,7 @@ Run everything from the repository root.
 sha256sum -c SHA256SUMS
 ```
 
-On macOS, use `shasum -a 256 -c SHA256SUMS`. Every line must report `OK`. `40/40 OK` covers every tracked file except `SHA256SUMS` itself. For the 3 path-scrubbed documents, see `RELEASE_MANIFEST.md`.
+On macOS, use `shasum -a 256 -c SHA256SUMS`. Every line must report `OK`. `42/42 OK` covers every tracked file except `SHA256SUMS` itself. For the 3 path-scrubbed documents, see `RELEASE_MANIFEST.md`.
 
 ## 2. Check the frozen code against Row 366
 
